@@ -1,19 +1,22 @@
-<script setup>
+<script setup lang="ts">
 useHead({
-  title: "My Nuxt.js App",
+  title: "Nurullah — Nuxt.js",
   meta: [
     {
       name: "description",
-      content: "This is the home page of my Nuxt.js app.",
+      content:
+        "Minimal Nuxt 4 learning starter with layouts, server API, and dynamic routes.",
     },
   ],
 });
 </script>
 
 <template>
-  <Header />
-  <main>
-    <slot />
-  </main>
-  <Footer />
+  <div class="site-shell">
+    <Header />
+    <main class="site-main">
+      <slot />
+    </main>
+    <Footer />
+  </div>
 </template>
